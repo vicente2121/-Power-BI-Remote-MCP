@@ -1,0 +1,14 @@
+{
+  "name": "powerbi-remote-mcp-stdio-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local stdio MCP bridge to the remote Power BI MCP endpoint using Azure CLI user authentication.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}

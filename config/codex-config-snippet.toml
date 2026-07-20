@@ -1,0 +1,8 @@
+# Add this block to %USERPROFILE%\.codex\config.toml.
+# Create the file if it does not exist.
+
+[mcp_servers.powerbi_remote]
+url = "http://127.0.0.1:39397/mcp"
+enabled = true
+startup_timeout_sec = 20.0
+tool_timeout_sec = 120.0

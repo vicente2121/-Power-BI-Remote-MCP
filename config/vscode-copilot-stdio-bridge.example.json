@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "powerbi-remote": {
+      "type": "stdio",
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\<usuario>\\Documents\\powerbi-remote-mcp-codex-kit\\copilot-stdio-bridge\\index.js"
+      ]
+    }
+  }
+}

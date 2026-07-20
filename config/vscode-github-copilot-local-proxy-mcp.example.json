@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "powerbi-remote": {
+      "type": "http",
+      "url": "http://127.0.0.1:39397/mcp"
+    }
+  }
+}
